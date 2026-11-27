@@ -87,7 +87,7 @@ def add_back_link(note: pathlib.Path, day: str) -> bool:
     if existing and not existing.endswith("\n"):
         existing += "\n"
     separator = "\n" if existing.strip() else ""
-    note.write_text(f"{existing}{separator}{day_link}\n")
+    note.write_text(f"{existing}{separator}## daily note\n\n{day_link}\n")
     return True
 
 
