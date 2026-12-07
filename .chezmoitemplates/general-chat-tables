@@ -1,0 +1,7 @@
+## Chat Tables
+
+When showing a table in chat, draw it as a plain-text grid inside a code block, so it never stacks into "header: value" cards.
+
+Keep it narrow enough for a phone.
+
+Tables in note files stay Markdown pipe tables.
