@@ -1,3 +1,12 @@
+{{- /*
+Why this section exists:
+
+On a phone, a wide Markdown table in chat gets restacked into one "header: value" card per row.
+
+It looks like YAML, and rows can no longer be compared by reading down a column.
+
+A code block is never restacked.
+*/ -}}
 ## Chat Tables
 
 When showing a table in chat, draw it as a plain-text grid inside a code block, so it never stacks into "header: value" cards.
