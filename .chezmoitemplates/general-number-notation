@@ -11,3 +11,7 @@ Show rounding with the ceiling symbols inline in the formula, as in `⌈1,237g �
 Report temperatures in Fahrenheit as the primary value, showing Celsius parenthetically if at all.
 
 Convert absolute temperatures as °F = °C × 9/5 + 32, and differences or offsets as °F = °C × 9/5 with no +32.
+
+A "user-friendly duration" is compact, lowercase, and unspaced, such as `8w5d` or `10d4h`.
+
+Show only two units, the largest nonzero one and the next one down, so weeks pair with days and minutes pair with seconds.
