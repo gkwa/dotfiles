@@ -12,6 +12,10 @@ Report temperatures in Fahrenheit as the primary value, showing Celsius parenthe
 
 Convert absolute temperatures as °F = °C × 9/5 + 32, and differences or offsets as °F = °C × 9/5 with no +32.
 
-A "user-friendly duration" is compact, lowercase, and unspaced, such as `8w5d` or `10d4h`.
+A "user-friendly duration" is compact, lowercase, and unspaced, such as `8w5d`, `10d4h`, `11mo2w`, or `1y6mo`.
 
-Show only two units, the largest nonzero one and the next one down, so weeks pair with days and minutes pair with seconds.
+Show only two units, the largest nonzero one and the next one down, so years pair with months, months pair with weeks, weeks pair with days, and minutes pair with seconds.
+
+The units from largest to smallest are `y` for years, `mo` for months, `w` for weeks, `d` for days, `h` for hours, `m` for minutes, and `s` for seconds.
+
+Months are calendar months, and a leftover that is smaller than the next unit down is dropped, never rounded.
